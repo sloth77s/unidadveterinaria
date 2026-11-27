@@ -1,0 +1,77 @@
+/* ------------------------------------------------------------------
+   UCIVET · Animaciones sutiles al hacer scroll
+   Sin dependencias. Solo actúa si el JS añadió la clase "js" al <html>.
+   Anima únicamente opacity y transform.
+   ------------------------------------------------------------------ */
+
+/* 1. Revelado al entrar en pantalla (600 ms, ease-out, 20 px) */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition: opacity .6s cubic-bezier(.25, .7, .35, 1),
+              transform .6s cubic-bezier(.25, .7, .35, 1);
+}
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* 2. Microinteracciones de tarjetas: elevación de 3 px, 220 ms */
+@media (hover: hover) and (pointer: fine) {
+  main a.group {
+    transition-duration: .22s;
+  }
+
+  main a.group:hover {
+    transform: translate3d(0, -3px, 0);
+  }
+}
+
+/* 3. Enlaces del menú y del pie: transición de color de 180 ms */
+header a,
+footer a,
+nav a {
+  transition: color .18s ease, background-color .18s ease, border-color .18s ease;
+}
+
+/* 4. Estrellas de la reseña: se encienden de izquierda a derecha (100 ms) */
+.js [data-star] {
+  display: inline-block;
+  opacity: .22;
+  transition: opacity .25s ease-out;
+}
+
+.js [data-star].on {
+  opacity: 1;
+}
+
+/* 5. Reserva de ancho en los contadores (evita saltos de diseño) */
+.score-number,
+.reviews-count .count-number {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  min-width: 3ch;
+}
+
+.score-number {
+  text-align: center;
+}
+
+.sn-stat [data-countup] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 6. Accesibilidad: si el sistema pide menos movimiento, todo visible */
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal],
+  .js [data-star] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  main a.group:hover {
+    transform: none;
+  }
+}

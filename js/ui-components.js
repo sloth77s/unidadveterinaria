@@ -19,13 +19,35 @@
     const mobileSpecBtn = document.getElementById('mobileSpecBtn');
     const mobileSpecList = document.getElementById('mobileSpecList');
     const mobileSpecArrow = document.getElementById('mobileSpecArrow');
+    const mobileServicesDetails = mobileMenu ? mobileMenu.querySelector('details') : null;
+
+    function closeMobileSpec() {
+      if (!mobileSpecList) return;
+      mobileSpecList.classList.add('hidden');
+      if (mobileSpecArrow) mobileSpecArrow.classList.remove('rotate-180');
+      if (mobileSpecBtn) mobileSpecBtn.setAttribute('aria-expanded', 'false');
+    }
+
     if (mobileSpecBtn && mobileSpecList) {
       mobileSpecBtn.addEventListener('click', () => {
+        const willOpen = mobileSpecList.classList.contains('hidden');
         mobileSpecList.classList.toggle('hidden');
         if (mobileSpecArrow) {
           mobileSpecArrow.classList.toggle('rotate-180');
         }
-        mobileSpecBtn.setAttribute('aria-expanded', mobileSpecList.classList.contains('hidden') ? 'false' : 'true');
+        mobileSpecBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+
+        // Solo un desplegable abierto a la vez
+        if (willOpen && mobileServicesDetails) {
+          mobileServicesDetails.open = false;
+        }
+      });
+    }
+
+    // Al abrir Servicios, cerrar Especialidades
+    if (mobileServicesDetails) {
+      mobileServicesDetails.addEventListener('toggle', function() {
+        if (mobileServicesDetails.open) closeMobileSpec();
       });
     }
   }
@@ -34,6 +56,14 @@
   function initDesktopDropdown() {
     const dropdownToggles = document.querySelectorAll('.relative.group > button');
     dropdownToggles.forEach(function(toggle) {
+      // Al pasar a otro desplegable, cerrar el anterior
+      toggle.addEventListener('mouseenter', function() {
+        const parent = this.closest('.relative.group');
+        document.querySelectorAll('.relative.group.open').forEach(function(dd) {
+          if (dd !== parent) dd.classList.remove('open');
+        });
+      });
+
       toggle.addEventListener('click', function(e) {
         const parent = this.closest('.relative.group');
         const isOpen = parent.classList.contains('open');

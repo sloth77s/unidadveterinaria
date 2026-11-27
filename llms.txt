@@ -8,22 +8,37 @@
 - **Horarios:** Lunes a Sábado: 8:00 AM - 12:00 PM / 2:00 PM - 6:00 PM | Domingo: Cerrado
 
 ## Especialidades Médicas
-- [Citopatología Veterinaria](https://unidadveterinaria.com.co/servicios/citopatologia-veterinaria) - Análisis celular microscópico inmediato para detección de tumores e infecciones
-- [Cardiología Veterinaria](https://unidadveterinaria.com.co/servicios/cardiologia-veterinaria) - Evaluación cardiovascular, ecocardiografía doppler y manejo de arritmias
-- [Nefrología Veterinaria](https://unidadveterinaria.com.co/servicios/nefrologia-veterinaria) - Tratamiento de enfermedad renal aguda y crónica y salud de vías urinarias
-- [Gastroenterología Veterinaria](https://unidadveterinaria.com.co/servicios/gastroenterologia-veterinaria) - Diagnóstico de patologías digestivas, hepatológicas y pancreáticas
-- [Neurología Veterinaria](https://unidadveterinaria.com.co/servicios/neurologia-veterinaria) - Manejo de epilepsia, hernias discales y trastornos neuromusculares
-- [Medicina Interna Veterinaria](https://unidadveterinaria.com.co/servicios/medicina-interna-veterinaria) - Abordaje de enfermedades sistémicas, endocrinopatías y patologías complejas
-- [Nutrición Clínica Veterinaria](https://unidadveterinaria.com.co/servicios/nutricion-veterinaria) - Formulación de dietas médicas prescriptivas para pacientes con condiciones especiales
-- [Ortopedia y Traumatología](https://unidadveterinaria.com.co/servicios/ortopedia-veterinaria) - Evaluación quirúrgica y ortopédica de fracturas y ligamentos
-- [Oncología Veterinaria](https://unidadveterinaria.com.co/servicios/oncologia-veterinaria) - Tratamiento médico del cáncer en animales y quimioterapia personalizada
-- [Radiología y Diagnóstico](https://unidadveterinaria.com.co/servicios/radiologia-veterinaria) - Estudios radiográficos digitales y ultrasonografía de precisión
-- [Dermatología Veterinaria](https://unidadveterinaria.com.co/servicios/dermatologia-veterinaria) - Diagnóstico de alergias atópicas, otitis crónica y enfermedades de la piel
+- [Citopatología Veterinaria](https://unidadveterinaria.com.co/especialidades/citopatologia-veterinaria) - Análisis celular microscópico inmediato para detección de tumores e infecciones
+- [Cardiología Veterinaria](https://unidadveterinaria.com.co/especialidades/cardiologia-veterinaria) - Evaluación cardiovascular, ecocardiografía doppler y manejo de arritmias
+- [Nefrología Veterinaria](https://unidadveterinaria.com.co/especialidades/nefrologia-veterinaria) - Tratamiento de enfermedad renal aguda y crónica y salud de vías urinarias
+- [Gastroenterología Veterinaria](https://unidadveterinaria.com.co/especialidades/gastroenterologia-veterinaria) - Diagnóstico de patologías digestivas, hepatológicas y pancreáticas
+- [Neurología Veterinaria](https://unidadveterinaria.com.co/especialidades/neurologia-veterinaria) - Manejo de epilepsia, hernias discales y trastornos neuromusculares
+- [Medicina Interna Veterinaria](https://unidadveterinaria.com.co/especialidades/medicina-interna-veterinaria) - Abordaje de enfermedades sistémicas, endocrinopatías y patologías complejas
+- [Nutrición Clínica Veterinaria](https://unidadveterinaria.com.co/especialidades/nutricion-veterinaria) - Formulación de dietas médicas prescriptivas para pacientes con condiciones especiales
+- [Ortopedia y Traumatología](https://unidadveterinaria.com.co/especialidades/ortopedia-veterinaria) - Evaluación quirúrgica y ortopédica de fracturas y ligamentos
+- [Oncología Veterinaria](https://unidadveterinaria.com.co/especialidades/oncologia-veterinaria) - Tratamiento médico del cáncer en animales y quimioterapia personalizada
+- [Radiología y Diagnóstico](https://unidadveterinaria.com.co/especialidades/radiologia-veterinaria) - Estudios radiográficos digitales y ultrasonografía de precisión
+- [Dermatología Veterinaria](https://unidadveterinaria.com.co/especialidades/dermatologia-veterinaria) - Diagnóstico de alergias atópicas, otitis crónica y enfermedades de la piel
+
+## Servicios
+- [Ecografía veterinaria](https://unidadveterinaria.com.co/servicios/ecografia-veterinaria) - Ultrasonido abdominal y de tejidos blandos para diagnóstico en tiempo real
+- [Laboratorio clínico](https://unidadveterinaria.com.co/servicios/laboratorio-clinico-veterinaria) - Hemograma, química sanguínea, urianálisis y pruebas complementarias
+- [Muestras ecoguiadas](https://unidadveterinaria.com.co/servicios/muestras-ecoguiadas-veterinaria) - Toma de muestras guiada por ecografía para citología y biopsia
+- [Lavado broncoalveolar](https://unidadveterinaria.com.co/servicios/lavado-broncoalveolar-veterinaria) - Estudio del tracto respiratorio inferior mediante lavado broncoalveolar
+- [Cirugía veterinaria](https://unidadveterinaria.com.co/servicios/cirugia-veterinaria) - Procedimientos quirúrgicos programados con valoración preanestésica
+- [Ortopedia](https://unidadveterinaria.com.co/servicios/ortopedia-veterinaria) - Valoración de cojeras, fracturas y ligamentos, con plan quirúrgico o conservador
+- [Criocirugía](https://unidadveterinaria.com.co/servicios/criocirugia-veterinaria) - Criocirugía con nitrógeno líquido para lesiones cutáneas seleccionadas
+- [Vacunación](https://unidadveterinaria.com.co/servicios/vacunas-veterinaria) - Esquemas de vacunación caninos y felinos y refuerzos anuales
+- [Trámites para viaje](https://unidadveterinaria.com.co/servicios/tramites-viaje-veterinaria) - Certificado de salud y requisitos sanitarios para viajar con la mascota
+- [Nebulizaciones](https://unidadveterinaria.com.co/servicios/nebulizaciones-veterinaria) - Terapia respiratoria con medicamentos para tos, bronquitis y manejo de secreciones
+- [Test rápidos](https://unidadveterinaria.com.co/servicios/test-rapidos-veterinaria) - Pruebas de enfermedades infecciosas con resultados en minutos
+- [Profilaxis dental](https://unidadveterinaria.com.co/servicios/profilaxis-veterinaria) - Limpieza dental con ultrasonido, pulido y evaluación de encías
 
 ## Páginas Principales
 - [Inicio](https://unidadveterinaria.com.co/)
 - [Contacto y Ubicación](https://unidadveterinaria.com.co/contacto-y-ubicacion)
 - [Preguntas Frecuentes](https://unidadveterinaria.com.co/preguntas-frecuentes)
+- [Sobre Nosotros](https://unidadveterinaria.com.co/sobre-nosotros)
 - [Aviso Legal](https://unidadveterinaria.com.co/aviso-legal)
 - [Política de Privacidad](https://unidadveterinaria.com.co/politica-de-privacidad)
 - [Política de Cookies](https://unidadveterinaria.com.co/politica-de-cookies)

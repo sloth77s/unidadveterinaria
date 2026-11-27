@@ -35,16 +35,17 @@
   <Meta name="twitter:image" content="https://unidadveterinaria.com.co/img/og-unidad-veterinaria.png">
   <Meta property="og:locale" content="es_CO">
 
-
   <script src="https://cdn.tailwindcss.com"></script>
 
   <script src="js/tailwind-config.js"></script>
 
+  <!-- Animaciones sutiles al hacer scroll (global) -->
+  <link rel="stylesheet" href="/css/scroll-animations.css">
+  <script src="/js/scroll-animations.js" defer></script>
+
 </head>
 
 <body class="bg-brand-deepNavy text-white font-sans flex flex-col min-h-screen">
-
-
 
   <!-- Header -->
 
@@ -78,11 +79,53 @@
 
         <!-- Desktop Nav -->
 
-        <nav class="hidden md:flex items-center gap-8">
+        <nav class="hidden lg:flex items-center gap-8">
 
           <a href="/" class="text-sm font-medium text-slate-300 hover:text-white">Inicio</a>
 
           <a href="/#especialidades" class="text-sm font-medium text-slate-300 hover:text-brand-gold transition-colors">Especialidades</a>
+
+          <div class="relative group">
+
+            <button class="flex items-center gap-1.5 text-sm font-medium text-slate-200 hover:text-brand-gold transition-colors py-2">
+
+              <span>Servicios</span>
+
+              <svg class="w-4 h-4 text-brand-gold transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+
+            </button>
+
+            <div class="absolute top-full left-0 w-72 bg-brand-deepNavy rounded-xl shadow-xl border border-brand-gold/30 py-3 hidden group-hover:block opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+
+              <a href="/servicios/ecografia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Ecografía veterinaria</a>
+
+              <a href="/servicios/laboratorio-clinico-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Laboratorio clínico</a>
+
+              <a href="/servicios/muestras-ecoguiadas-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Muestras ecoguiadas</a>
+
+              <a href="/servicios/lavado-broncoalveolar-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Lavado broncoalveolar</a>
+
+              <a href="/servicios/cirugia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Cirugía veterinaria</a>
+
+              <a href="/servicios/ortopedia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Ortopedia</a>
+
+              <a href="/servicios/criocirugia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Criocirugía</a>
+
+              <a href="/servicios/vacunas-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Vacunación</a>
+
+              <a href="/servicios/tramites-viaje-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Trámites para viaje</a>
+
+              <a href="/servicios/nebulizaciones-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Nebulizaciones</a>
+
+              <a href="/servicios/test-rapidos-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Test rápidos</a>
+
+              <a href="/servicios/profilaxis-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Profilaxis dental</a>
+
+            </div>
+
+          </div>
+
+          <a href="/sobre-nosotros" class="text-sm font-medium text-slate-300 hover:text-brand-gold transition-colors">Nosotros</a>
 
           <a href="/preguntas-frecuentes" class="text-sm font-medium text-slate-300 hover:text-brand-gold transition-colors">FAQ</a>
 
@@ -100,7 +143,7 @@
 
           </a>
 
-          <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-white hover:text-brand-gold focus:outline-none" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-lg text-white hover:text-brand-gold focus:outline-none" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
 
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
 
@@ -114,11 +157,53 @@
 
     <!-- Mobile Drawer -->
 
-    <div id="mobileMenu" class="hidden md:hidden border-t border-brand-gold/30 bg-brand-deepNavy px-4 pt-4 pb-6 space-y-1">
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-brand-gold/30 bg-brand-deepNavy px-4 pt-4 pb-6 space-y-1">
 
       <a href="/" class="block font-semibold text-brand-gold text-sm py-2">Inicio</a>
 
       <a href="/#especialidades" class="block font-medium text-slate-200 text-sm py-2 hover:text-brand-gold">Especialidades</a>
+
+      <details class="group">
+
+        <summary class="flex items-center justify-between w-full font-medium text-slate-200 text-sm py-2 hover:text-brand-gold focus:outline-none">
+
+          <span>Servicios</span>
+
+          <svg class="w-4 h-4 text-brand-gold transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+
+        </summary>
+
+        <div class="pl-3 border-l-2 border-brand-gold space-y-1 pb-2 mt-1">
+
+          <a href="/servicios/ecografia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Ecografía veterinaria</a>
+
+          <a href="/servicios/laboratorio-clinico-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Laboratorio clínico</a>
+
+          <a href="/servicios/muestras-ecoguiadas-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Muestras ecoguiadas</a>
+
+          <a href="/servicios/lavado-broncoalveolar-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Lavado broncoalveolar</a>
+
+          <a href="/servicios/cirugia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Cirugía veterinaria</a>
+
+          <a href="/servicios/ortopedia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Ortopedia</a>
+
+          <a href="/servicios/criocirugia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Criocirugía</a>
+
+          <a href="/servicios/vacunas-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Vacunación</a>
+
+          <a href="/servicios/tramites-viaje-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Trámites para viaje</a>
+
+          <a href="/servicios/nebulizaciones-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Nebulizaciones</a>
+
+          <a href="/servicios/test-rapidos-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Test rápidos</a>
+
+          <a href="/servicios/profilaxis-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Profilaxis dental</a>
+
+        </div>
+
+      </details>
+
+      <a href="/sobre-nosotros" class="block font-medium text-slate-200 text-sm py-2 hover:text-brand-gold">Nosotros</a>
 
       <a href="/preguntas-frecuentes" class="block font-medium text-slate-200 text-sm py-2 hover:text-brand-gold">FAQ</a>
 
@@ -137,8 +222,6 @@
     </div>
 
   </header>
-
-
 
   <main class="flex-grow py-12 bg-brand-deepNavy">
 
@@ -162,8 +245,6 @@
 
       </div>
 
-
-
       <div class="bg-brand-royalBlue/20 p-6 sm:p-8 rounded-2xl border border-brand-gold/20 shadow-sm space-y-8">
 
         
@@ -179,8 +260,6 @@
           </p>
 
         </section>
-
-
 
         <section class="border-t border-brand-gold/20 pt-6 p-6 bg-brand-deepNavy/50 rounded-lg border border-brand-gold/10">
 
@@ -209,8 +288,6 @@
           </p>
 
         </section>
-
-
 
         <section class="border-t border-brand-gold/20 pt-6">
 
@@ -246,8 +323,6 @@
 
         </section>
 
-
-
         <section class="border-t border-brand-gold/20 pt-6">
 
           <h2 class="text-xl font-semibold text-white mb-4">Cómo Gestionar y Eliminar Cookies</h2>
@@ -278,8 +353,6 @@
 
         </section>
 
-
-
         <section class="border-t border-brand-gold/20 pt-6">
 
           <h2 class="text-xl font-semibold text-white mb-4">Consentimiento</h2>
@@ -291,8 +364,6 @@
           </p>
 
         </section>
-
-
 
         <section class="border-t border-brand-gold/20 pt-6">
 
@@ -306,15 +377,11 @@
 
         </section>
 
-
-
       </div>
 
     </div>
 
   </main>
-
-
 
   <footer class="bg-brand-deepNavy text-white py-12 border-t border-brand-gold/40">
 
@@ -352,6 +419,8 @@
 
             <li><a href="/#especialidades" class="hover:text-white transition">Especialidades</a></li>
 
+            <li><a href="/sobre-nosotros" class="hover:text-white transition">Nosotros</a></li>
+
             <li><a href="/contacto-y-ubicacion" class="hover:text-white transition">Contacto</a></li>
 
           </ul>
@@ -386,33 +455,9 @@
 
   </footer>
 
-
-
   <script src="js/ui-components.js" defer></script>
 
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 

@@ -36,10 +36,7 @@
   <Meta name="twitter:image" content="https://unidadveterinaria.com.co/img/og-unidad-veterinaria.png">
   <Meta property="og:locale" content="es_CO">
 
-
   <!-- Schema.org JSON-LD MedicalBusiness -->
-
-
 
   <!-- Schema.org JSON-LD MedicalBusiness -->
 
@@ -93,11 +90,13 @@
 
   <link rel="manifest" href="/manifest.json">
 
+  <!-- Animaciones sutiles al hacer scroll (global) -->
+  <link rel="stylesheet" href="/css/scroll-animations.css">
+  <script src="/js/scroll-animations.js" defer></script>
+
 </head>
 
 <body class="bg-brand-deepNavy text-white font-sans flex flex-col min-h-screen">
-
-
 
   <!-- Header -->
 
@@ -131,7 +130,7 @@
 
         <!-- Desktop Nav -->
 
-        <nav class="hidden md:flex items-center gap-8">
+        <nav class="hidden lg:flex items-center gap-8">
 
           <a href="/" class="text-sm font-medium text-slate-300 hover:text-white">Inicio</a>
 
@@ -147,31 +146,73 @@
 
             <div class="absolute top-full left-0 w-72 bg-brand-deepNavy rounded-xl shadow-xl border border-brand-gold/30 py-3 hidden group-hover:block opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
 
-              <a href="/servicios/citopatologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Citopatología Veterinaria</a>
+              <a href="/especialidades/citopatologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Citopatología Veterinaria</a>
 
-              <a href="/servicios/cardiologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Cardiología Veterinaria</a>
+              <a href="/especialidades/cardiologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Cardiología Veterinaria</a>
 
-              <a href="/servicios/nefrologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Nefrología Veterinaria</a>
+              <a href="/especialidades/nefrologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Nefrología Veterinaria</a>
 
-              <a href="/servicios/gastroenterologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Gastroenterología Veterinaria</a>
+              <a href="/especialidades/gastroenterologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Gastroenterología Veterinaria</a>
 
-              <a href="/servicios/neurologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Neurología Veterinaria</a>
+              <a href="/especialidades/neurologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Neurología Veterinaria</a>
 
-              <a href="/servicios/medicina-interna-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Medicina Interna Veterinaria</a>
+              <a href="/especialidades/medicina-interna-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Medicina Interna Veterinaria</a>
 
-              <a href="/servicios/nutricion-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Nutrición Clínica Veterinaria</a>
+              <a href="/especialidades/nutricion-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Nutrición Clínica Veterinaria</a>
 
-              <a href="/servicios/ortopedia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Ortopedia y Traumatología</a>
+              <a href="/especialidades/ortopedia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Ortopedia y Traumatología</a>
 
-              <a href="/servicios/oncologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Oncología Veterinaria</a>
+              <a href="/especialidades/oncologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Oncología Veterinaria</a>
 
-              <a href="/servicios/radiologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Radiología y Diagnóstico</a>
+              <a href="/especialidades/radiologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Radiología y Diagnóstico</a>
 
-              <a href="/servicios/dermatologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Dermatología Veterinaria</a>
+              <a href="/especialidades/dermatologia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Dermatología Veterinaria</a>
 
             </div>
 
           </div>
+
+          <div class="relative group">
+
+            <button class="flex items-center gap-1.5 text-sm font-medium text-slate-200 hover:text-brand-gold transition-colors py-2">
+
+              <span>Servicios</span>
+
+              <svg class="w-4 h-4 text-brand-gold transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+
+            </button>
+
+            <div class="absolute top-full left-0 w-72 bg-brand-deepNavy rounded-xl shadow-xl border border-brand-gold/30 py-3 hidden group-hover:block opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all">
+
+              <a href="/servicios/ecografia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Ecografía veterinaria</a>
+
+              <a href="/servicios/laboratorio-clinico-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Laboratorio clínico</a>
+
+              <a href="/servicios/muestras-ecoguiadas-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Muestras ecoguiadas</a>
+
+              <a href="/servicios/lavado-broncoalveolar-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Lavado broncoalveolar</a>
+
+              <a href="/servicios/cirugia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Cirugía veterinaria</a>
+
+              <a href="/servicios/ortopedia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Ortopedia</a>
+
+              <a href="/servicios/criocirugia-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Criocirugía</a>
+
+              <a href="/servicios/vacunas-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Vacunación</a>
+
+              <a href="/servicios/tramites-viaje-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Trámites para viaje</a>
+
+              <a href="/servicios/nebulizaciones-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Nebulizaciones</a>
+
+              <a href="/servicios/test-rapidos-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Test rápidos</a>
+
+              <a href="/servicios/profilaxis-veterinaria" class="block px-4 py-2 text-xs font-medium text-slate-200 hover:bg-brand-royalBlue hover:text-brand-gold border-l-2 border-transparent hover:border-brand-gold">Profilaxis dental</a>
+
+            </div>
+
+          </div>
+
+          <a href="/sobre-nosotros" class="text-sm font-medium text-slate-200 hover:text-brand-gold transition-colors">Nosotros</a>
 
           <a href="/preguntas-frecuentes" class="text-sm font-medium text-slate-200 hover:text-brand-gold transition-colors">FAQ</a>
 
@@ -189,7 +230,7 @@
 
           </a>
 
-          <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-white hover:text-brand-gold focus:outline-none" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+          <button id="mobileMenuBtn" class="lg:hidden p-2 rounded-lg text-white hover:text-brand-gold focus:outline-none" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
 
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
 
@@ -203,11 +244,9 @@
 
     <!-- Mobile Drawer -->
 
-    <div id="mobileMenu" class="hidden md:hidden border-t border-brand-gold/30 bg-brand-deepNavy px-4 pt-4 pb-6 space-y-1">
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-brand-gold/30 bg-brand-deepNavy px-4 pt-4 pb-6 space-y-1">
 
       <a href="/" class="block font-semibold text-brand-gold text-sm py-2">Inicio</a>
-
-
 
       <!-- Especialidades toggle -->
 
@@ -223,33 +262,73 @@
 
         <div id="mobileSpecList" class="hidden pl-3 border-l-2 border-brand-gold space-y-1 pb-2 mt-1">
 
-          <a href="/servicios/citopatologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Citopatología</a>
+          <a href="/especialidades/citopatologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Citopatología</a>
 
-          <a href="/servicios/cardiologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Cardiología</a>
+          <a href="/especialidades/cardiologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Cardiología</a>
 
-          <a href="/servicios/nefrologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Nefrología</a>
+          <a href="/especialidades/nefrologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Nefrología</a>
 
-          <a href="/servicios/gastroenterologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Gastroenterología</a>
+          <a href="/especialidades/gastroenterologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Gastroenterología</a>
 
-          <a href="/servicios/neurologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Neurología</a>
+          <a href="/especialidades/neurologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Neurología</a>
 
-          <a href="/servicios/medicina-interna-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Medicina Interna</a>
+          <a href="/especialidades/medicina-interna-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Medicina Interna</a>
 
-          <a href="/servicios/nutricion-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Nutrición Clínica</a>
+          <a href="/especialidades/nutricion-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Nutrición Clínica</a>
 
-          <a href="/servicios/ortopedia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Ortopedia</a>
+          <a href="/especialidades/ortopedia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Ortopedia</a>
 
-          <a href="/servicios/oncologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Oncología</a>
+          <a href="/especialidades/oncologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Oncología</a>
 
-          <a href="/servicios/radiologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Radiología</a>
+          <a href="/especialidades/radiologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Radiología</a>
 
-          <a href="/servicios/dermatologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Dermatología</a>
+          <a href="/especialidades/dermatologia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Dermatología</a>
 
         </div>
 
       </div>
 
+      <details class="group">
 
+        <summary class="flex items-center justify-between w-full font-medium text-slate-200 text-sm py-2 hover:text-brand-gold focus:outline-none">
+
+          <span>Servicios</span>
+
+          <svg class="w-4 h-4 text-brand-gold transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+
+        </summary>
+
+        <div class="pl-3 border-l-2 border-brand-gold space-y-1 pb-2 mt-1">
+
+          <a href="/servicios/ecografia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Ecografía veterinaria</a>
+
+          <a href="/servicios/laboratorio-clinico-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Laboratorio clínico</a>
+
+          <a href="/servicios/muestras-ecoguiadas-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Muestras ecoguiadas</a>
+
+          <a href="/servicios/lavado-broncoalveolar-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Lavado broncoalveolar</a>
+
+          <a href="/servicios/cirugia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Cirugía veterinaria</a>
+
+          <a href="/servicios/ortopedia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Ortopedia</a>
+
+          <a href="/servicios/criocirugia-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Criocirugía</a>
+
+          <a href="/servicios/vacunas-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Vacunación</a>
+
+          <a href="/servicios/tramites-viaje-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Trámites para viaje</a>
+
+          <a href="/servicios/nebulizaciones-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Nebulizaciones</a>
+
+          <a href="/servicios/test-rapidos-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Test rápidos</a>
+
+          <a href="/servicios/profilaxis-veterinaria" class="block text-xs text-slate-200 py-1 hover:text-brand-gold">Profilaxis dental</a>
+
+        </div>
+
+      </details>
+
+      <a href="/sobre-nosotros" class="block font-medium text-slate-200 text-sm py-2 hover:text-brand-gold">Nosotros</a>
 
       <a href="/preguntas-frecuentes" class="block font-medium text-slate-200 text-sm py-2 hover:text-brand-gold">FAQ</a>
 
@@ -269,8 +348,6 @@
 
   </header>
 
-
-
   <main class="flex-grow py-12 bg-brand-deepNavy">
 
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -287,13 +364,11 @@
 
         <p class="mt-3 text-sm text-slate-300">
 
-          Sede Clínica en Villavicencio, Meta. Le atendemos Exclusivamente con Cita Previa para garantizar Atención médica personalizada.
+          Clínica en Villavicencio, Meta. Le atendemos Exclusivamente con Cita Previa para garantizar Atención médica personalizada.
 
         </p>
 
       </div>
-
-
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
 
@@ -311,8 +386,6 @@
 
           </div>
 
-
-
           <div class="space-y-4">
 
             <div class="flex items-start gap-4">
@@ -321,15 +394,13 @@
 
               <div>
 
-                <h3 class="text-xs font-bold text-white uppercase tracking-wider">Dirección Sede</h3>
+                <h3 class="text-xs font-bold text-white uppercase tracking-wider">Dirección</h3>
 
                 <p class="text-sm text-slate-200 mt-0.5">Cra. 19a #36A-27, Villavicencio, Meta, Colombia</p>
 
               </div>
 
             </div>
-
-
 
             <div class="flex items-start gap-4">
 
@@ -344,8 +415,6 @@
               </div>
 
             </div>
-
-
 
             <div class="flex items-start gap-4">
 
@@ -365,8 +434,6 @@
 
             </div>
 
-
-
             <div class="flex items-start gap-4">
 
               <div class="p-3 bg-brand-deepNavy/5 text-white rounded-xl border border-brand-gold/30 shrink-0">✔</div>
@@ -385,8 +452,6 @@
 
           </div>
 
-
-
           <div class="pt-4 border-t border-brand-gold/20">
 
             <a href="https://wa.me/573219930949?text=Hola,%20quisiera%20agendar%20una%20Consulta" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 w-full py-3.5 bg-brand-whatsapp text-white font-semibold text-sm rounded-xl shadow-sm hover:brightness-105 transition-all">
@@ -399,9 +464,6 @@
 
         </div>
 
-
-
-
                   <!-- Google Maps & Navigation -->
 
         <div class="bg-brand-royalBlue/20 p-6 sm:p-8 rounded-2xl border border-brand-gold/20 shadow-sm space-y-6">
@@ -410,11 +472,9 @@
 
             <h2 class="text-lg font-bold text-white mb-1">Mapa de Ubicación</h2>
 
-            <p class="text-xs text-slate-300">Sede Clínica de especialidades en Villavicencio.</p>
+            <p class="text-xs text-slate-300">Clínica de especialidades en Villavicencio.</p>
 
           </div>
-
-
 
           <!-- Embed Maps -->
 
@@ -423,8 +483,6 @@
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.3567491324307!2d-73.6223076243026!3d4.150060895823752!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1b518b6976c4513%3A0xb3ed437e7e6f6a1!2sUNIDAD%20Veterinaria%20DAVID%20AGUILAR!5e0!3m2!1ses-419!2sco!4v1790905914057!5m2!1ses-419!2sco" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mapa de la Unidad Veterinaria David Aguilar - Cra. 19a #36A-27 Villavicencio"></iframe>
 
           </div>
-
-
 
           <!-- GPS Button Callout -->
 
@@ -441,8 +499,6 @@
           </div>
 
         </div>
-
-
 
       </div>
 
@@ -480,50 +536,47 @@
 
         </div>
 
-
         <div>
 
           <h4 class="text-xs font-bold text-brand-gold uppercase tracking-wider mb-3">Especialidades</h4>
 
           <ul class="space-y-2 text-xs text-slate-300">
 
-            <li><a href="/servicios/citopatologia-veterinaria" class="hover:text-brand-gold">Citopatología</a></li>
+            <li><a href="/especialidades/citopatologia-veterinaria" class="hover:text-brand-gold">Citopatología</a></li>
 
-            <li><a href="/servicios/cardiologia-veterinaria" class="hover:text-brand-gold">Cardiología</a></li>
+            <li><a href="/especialidades/cardiologia-veterinaria" class="hover:text-brand-gold">Cardiología</a></li>
 
-            <li><a href="/servicios/nefrologia-veterinaria" class="hover:text-brand-gold">Nefrología</a></li>
+            <li><a href="/especialidades/nefrologia-veterinaria" class="hover:text-brand-gold">Nefrología</a></li>
 
-            <li><a href="/servicios/gastroenterologia-veterinaria" class="hover:text-brand-gold">Gastroenterología</a></li>
+            <li><a href="/especialidades/gastroenterologia-veterinaria" class="hover:text-brand-gold">Gastroenterología</a></li>
 
-            <li><a href="/servicios/neurologia-veterinaria" class="hover:text-brand-gold">Neurología</a></li>
+            <li><a href="/especialidades/neurologia-veterinaria" class="hover:text-brand-gold">Neurología</a></li>
 
           </ul>
 
         </div>
-
 
         <div>
 
-          <h4 class="text-xs font-bold text-brand-gold uppercase tracking-wider mb-3">Más Servicios</h4>
+          <h4 class="text-xs font-bold text-brand-gold uppercase tracking-wider mb-3">Más Especialidades</h4>
 
           <ul class="space-y-2 text-xs text-slate-300">
 
-            <li><a href="/servicios/medicina-interna-veterinaria" class="hover:text-brand-gold">Medicina Interna</a></li>
+            <li><a href="/especialidades/medicina-interna-veterinaria" class="hover:text-brand-gold">Medicina Interna</a></li>
 
-            <li><a href="/servicios/nutricion-veterinaria" class="hover:text-brand-gold">Nutrición Clínica</a></li>
+            <li><a href="/especialidades/nutricion-veterinaria" class="hover:text-brand-gold">Nutrición Clínica</a></li>
 
-            <li><a href="/servicios/ortopedia-veterinaria" class="hover:text-brand-gold">Ortopedia</a></li>
+            <li><a href="/especialidades/ortopedia-veterinaria" class="hover:text-brand-gold">Ortopedia</a></li>
 
-            <li><a href="/servicios/oncologia-veterinaria" class="hover:text-brand-gold">Oncología</a></li>
+            <li><a href="/especialidades/oncologia-veterinaria" class="hover:text-brand-gold">Oncología</a></li>
 
-            <li><a href="/servicios/radiologia-veterinaria" class="hover:text-brand-gold">Radiología</a></li>
+            <li><a href="/especialidades/radiologia-veterinaria" class="hover:text-brand-gold">Radiología</a></li>
 
-            <li><a href="/servicios/dermatologia-veterinaria" class="hover:text-brand-gold">Dermatología</a></li>
+            <li><a href="/especialidades/dermatologia-veterinaria" class="hover:text-brand-gold">Dermatología</a></li>
 
           </ul>
 
         </div>
-
 
         <div>
 
@@ -534,6 +587,8 @@
             <li><a href="/contacto-y-ubicacion" class="hover:text-brand-gold">Contacto y Ubicación</a></li>
 
             <li><a href="/preguntas-frecuentes" class="hover:text-brand-gold">Preguntas Frecuentes</a></li>
+
+            <li><a href="/sobre-nosotros" class="hover:text-brand-gold">Nosotros</a></li>
 
             <li><a href="/aviso-legal" class="hover:text-brand-gold">Aviso Legal</a></li>
 
@@ -547,7 +602,6 @@
 
       </div>
 
-
       <div class="pt-6 border-t border-brand-royalBlue text-center text-xs text-slate-300">
 
         <p>&copy; 2026 Unidad Veterinaria David Aguilar. Todos los derechos reservados. Villavicencio, Meta, Colombia.</p>
@@ -558,8 +612,6 @@
 
   </footer>
 
-
-
   <script src="js/main.js" defer></script>
 
   <script src="js/ui-components.js" defer></script>
@@ -567,20 +619,4 @@
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 

@@ -10,16 +10,90 @@ https://unidadveterinaria.pages.dev/* https://unidadveterinaria.com.co/:splat 30
 /aviso-legal.html /aviso-legal 301
 /politica-de-privacidad.html /politica-de-privacidad 301
 /politica-de-cookies.html /politica-de-cookies 301
+/sobre-nosotros.html /sobre-nosotros 301
 
-# 3. ESPECIALIDADES MÉDICAS
-/servicios/cardiologia-veterinaria.html /servicios/cardiologia-veterinaria 301
-/servicios/citopatologia-veterinaria.html /servicios/citopatologia-veterinaria 301
-/servicios/dermatologia-veterinaria.html /servicios/dermatologia-veterinaria 301
-/servicios/gastroenterologia-veterinaria.html /servicios/gastroenterologia-veterinaria 301
-/servicios/medicina-interna-veterinaria.html /servicios/medicina-interna-veterinaria 301
-/servicios/nefrologia-veterinaria.html /servicios/nefrologia-veterinaria 301
-/servicios/neurologia-veterinaria.html /servicios/neurologia-veterinaria 301
-/servicios/nutricion-veterinaria.html /servicios/nutricion-veterinaria 301
-/servicios/oncologia-veterinaria.html /servicios/oncologia-veterinaria 301
+# 3. ESPECIALIDADES: /servicios/<slug> -> /especialidades/<slug>
+# 301 directo a la URL final (sin cadenas de redirección)
+/servicios/citopatologia-veterinaria      /especialidades/citopatologia-veterinaria 301
+/servicios/citopatologia-veterinaria.html /especialidades/citopatologia-veterinaria 301
+/servicios/cardiologia-veterinaria      /especialidades/cardiologia-veterinaria 301
+/servicios/cardiologia-veterinaria.html /especialidades/cardiologia-veterinaria 301
+/servicios/nefrologia-veterinaria      /especialidades/nefrologia-veterinaria 301
+/servicios/nefrologia-veterinaria.html /especialidades/nefrologia-veterinaria 301
+/servicios/gastroenterologia-veterinaria      /especialidades/gastroenterologia-veterinaria 301
+/servicios/gastroenterologia-veterinaria.html /especialidades/gastroenterologia-veterinaria 301
+/servicios/neurologia-veterinaria      /especialidades/neurologia-veterinaria 301
+/servicios/neurologia-veterinaria.html /especialidades/neurologia-veterinaria 301
+/servicios/medicina-interna-veterinaria      /especialidades/medicina-interna-veterinaria 301
+/servicios/medicina-interna-veterinaria.html /especialidades/medicina-interna-veterinaria 301
+/servicios/nutricion-veterinaria      /especialidades/nutricion-veterinaria 301
+/servicios/nutricion-veterinaria.html /especialidades/nutricion-veterinaria 301
+/servicios/oncologia-veterinaria      /especialidades/oncologia-veterinaria 301
+/servicios/oncologia-veterinaria.html /especialidades/oncologia-veterinaria 301
+/servicios/radiologia-veterinaria      /especialidades/radiologia-veterinaria 301
+/servicios/radiologia-veterinaria.html /especialidades/radiologia-veterinaria 301
+/servicios/dermatologia-veterinaria      /especialidades/dermatologia-veterinaria 301
+/servicios/dermatologia-veterinaria.html /especialidades/dermatologia-veterinaria 301
+
+# URLs limpias internas de las páginas de especialidad
+/especialidades/citopatologia-veterinaria.html /especialidades/citopatologia-veterinaria 301
+/especialidades/cardiologia-veterinaria.html /especialidades/cardiologia-veterinaria 301
+/especialidades/nefrologia-veterinaria.html /especialidades/nefrologia-veterinaria 301
+/especialidades/gastroenterologia-veterinaria.html /especialidades/gastroenterologia-veterinaria 301
+/especialidades/neurologia-veterinaria.html /especialidades/neurologia-veterinaria 301
+/especialidades/medicina-interna-veterinaria.html /especialidades/medicina-interna-veterinaria 301
+/especialidades/nutricion-veterinaria.html /especialidades/nutricion-veterinaria 301
+/especialidades/ortopedia-veterinaria.html /especialidades/ortopedia-veterinaria 301
+/especialidades/oncologia-veterinaria.html /especialidades/oncologia-veterinaria 301
+/especialidades/radiologia-veterinaria.html /especialidades/radiologia-veterinaria 301
+/especialidades/dermatologia-veterinaria.html /especialidades/dermatologia-veterinaria 301
+
+# Hub de especialidades todavía no creado (302 temporal)
+/especialidades  /#especialidades 302
+/especialidades/ /#especialidades 302
+
+# 4. SERVICIOS (sin página raíz: el menú es un desplegable)
+# URLs nuevas con sufijo -veterinaria
+# Ojo: /servicios/ortopedia-veterinaria ya NO redirige a la especialidad;
+# ahora es la página del servicio de ortopedia (contenido distinto de
+# /especialidades/ortopedia-veterinaria).
+
+# .html -> URL limpia
+/servicios/ecografia-veterinaria.html /servicios/ecografia-veterinaria 301
+/servicios/laboratorio-clinico-veterinaria.html /servicios/laboratorio-clinico-veterinaria 301
+/servicios/muestras-ecoguiadas-veterinaria.html /servicios/muestras-ecoguiadas-veterinaria 301
+/servicios/lavado-broncoalveolar-veterinaria.html /servicios/lavado-broncoalveolar-veterinaria 301
+/servicios/cirugia-veterinaria.html /servicios/cirugia-veterinaria 301
 /servicios/ortopedia-veterinaria.html /servicios/ortopedia-veterinaria 301
-/servicios/radiologia-veterinaria.html /servicios/radiologia-veterinaria 301
+/servicios/criocirugia-veterinaria.html /servicios/criocirugia-veterinaria 301
+/servicios/vacunas-veterinaria.html /servicios/vacunas-veterinaria 301
+/servicios/tramites-viaje-veterinaria.html /servicios/tramites-viaje-veterinaria 301
+
+# URLs antiguas (sin sufijo) -> nuevas (301 directo, sin cadenas)
+/servicios/ecografia /servicios/ecografia-veterinaria 301
+/servicios/laboratorio-clinico /servicios/laboratorio-clinico-veterinaria 301
+/servicios/muestras-ecoguiadas /servicios/muestras-ecoguiadas-veterinaria 301
+/servicios/lavado-broncoalveolar /servicios/lavado-broncoalveolar-veterinaria 301
+/servicios/cirugia /servicios/cirugia-veterinaria 301
+/servicios/ortopedia /servicios/ortopedia-veterinaria 301
+/servicios/criocirugia /servicios/criocirugia-veterinaria 301
+/servicios/vacunas /servicios/vacunas-veterinaria 301
+/servicios/tramites-viaje /servicios/tramites-viaje-veterinaria 301
+
+# .html antiguas -> nuevas
+/servicios/ecografia.html /servicios/ecografia-veterinaria 301
+/servicios/laboratorio-clinico.html /servicios/laboratorio-clinico-veterinaria 301
+/servicios/muestras-ecoguiadas.html /servicios/muestras-ecoguiadas-veterinaria 301
+/servicios/lavado-broncoalveolar.html /servicios/lavado-broncoalveolar-veterinaria 301
+/servicios/cirugia.html /servicios/cirugia-veterinaria 301
+/servicios/ortopedia.html /servicios/ortopedia-veterinaria 301
+/servicios/criocirugia.html /servicios/criocirugia-veterinaria 301
+/servicios/vacunas.html /servicios/vacunas-veterinaria 301
+/servicios/tramites-viaje.html /servicios/tramites-viaje-veterinaria 301
+
+# 5. SERVICIOS NUEVOS (.html -> URL limpia)
+/servicios/nebulizaciones-veterinaria.html /servicios/nebulizaciones-veterinaria 301
+/servicios/test-rapidos-veterinaria.html /servicios/test-rapidos-veterinaria 301
+/servicios/profilaxis-veterinaria.html /servicios/profilaxis-veterinaria 301
+/servicios/fototerapia-veterinaria /#especialidades 301
+/servicios/fototerapia-veterinaria.html /#especialidades 301

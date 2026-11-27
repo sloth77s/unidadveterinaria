@@ -1,7 +1,7 @@
 // UCIVET Service Worker
 // Provides offline caching for static assets
 
-const CACHE_NAME = 'ucivet-v1';
+const CACHE_NAME = 'ucivet-v37';
 const STATIC_ASSETS = [
   '/',
   '/index',
@@ -10,20 +10,22 @@ const STATIC_ASSETS = [
   '/aviso-legal',
   '/politica-de-privacidad',
   '/politica-de-cookies',
-  '/servicios/cardiologia-veterinaria',
-  '/servicios/citopatologia-veterinaria',
-  '/servicios/dermatologia-veterinaria',
-  '/servicios/gastroenterologia-veterinaria',
-  '/servicios/medicina-interna-veterinaria',
-  '/servicios/nefrologia-veterinaria',
-  '/servicios/neurologia-veterinaria',
-  '/servicios/nutricion-veterinaria',
-  '/servicios/oncologia-veterinaria',
-  '/servicios/ortopedia-veterinaria',
-  '/servicios/radiologia-veterinaria',
+  '/especialidades/cardiologia-veterinaria',
+  '/especialidades/citopatologia-veterinaria',
+  '/especialidades/dermatologia-veterinaria',
+  '/especialidades/gastroenterologia-veterinaria',
+  '/especialidades/medicina-interna-veterinaria',
+  '/especialidades/nefrologia-veterinaria',
+  '/especialidades/neurologia-veterinaria',
+  '/especialidades/nutricion-veterinaria',
+  '/especialidades/oncologia-veterinaria',
+  '/especialidades/ortopedia-veterinaria',
+  '/especialidades/radiologia-veterinaria',
   '/js/ui-components.js',
   '/js/tailwind-config.js',
+  '/js/scroll-animations.js',
   '/css/custom.css',
+  '/css/scroll-animations.css',
   '/img/logo-unidad-veterinaria.webp',
   '/img/fondo-del-hero.webp',
   '/manifest.json'
