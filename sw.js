@@ -1,7 +1,7 @@
 // UCIVET Service Worker
 // Provides offline caching for static assets
 
-const CACHE_NAME = 'ucivet-v37';
+const CACHE_NAME = 'ucivet-v39';
 const STATIC_ASSETS = [
   '/',
   '/index',

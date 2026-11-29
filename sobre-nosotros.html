@@ -51,163 +51,10 @@
   <!-- Schema.org JSON-LD — SOLO EN ESTA PÁGINA -->
 
   <!-- AboutPage -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "AboutPage",
-    "@id": "https://unidadveterinaria.com.co/sobre-nosotros#aboutpage",
-    "url": "https://unidadveterinaria.com.co/sobre-nosotros",
-    "name": "Sobre Nosotros | Unidad Veterinaria David Aguilar",
-    "description": "Historia, formación del Dr. David Aguilar y forma de trabajo de Unidad Veterinaria en Villavicencio, Meta.",
-    "inLanguage": "es-CO",
-    "isPartOf": {
-      "@type": "WebSite",
-      "@id": "https://unidadveterinaria.com.co/#website",
-      "url": "https://unidadveterinaria.com.co/",
-      "name": "Unidad Veterinaria David Aguilar"
-    },
-    "about": {
-      "@id": "https://unidadveterinaria.com.co/#veterinarycare"
-    },
-    "mainEntity": {
-      "@id": "https://unidadveterinaria.com.co/sobre-nosotros#david-aguilar"
-    },
-    "breadcrumb": {
-      "@id": "https://unidadveterinaria.com.co/sobre-nosotros#breadcrumb"
-    },
-    "primaryImageOfPage": {
-      "@type": "ImageObject",
-      "url": "https://unidadveterinaria.com.co/img/og-unidad-veterinaria.png",
-      "width": 1200,
-      "height": 630
-    }
-  }
-  </script>
-
-  <!-- VeterinaryCare -->
+<!-- VeterinaryCare -->
   <!-- PENDIENTE: agregar "foundingDate": "AAAA" dentro de este bloque cuando se confirme el año de apertura de la clínica. -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "VeterinaryCare",
-    "@id": "https://unidadveterinaria.com.co/#veterinarycare",
-    "name": "Unidad Veterinaria David Aguilar",
-    "description": "Clínica veterinaria de especialidades y cuidados intensivos en Villavicencio, Meta. Consulta externa exclusivamente con cita previa.",
-    "url": "https://unidadveterinaria.com.co/",
-    "image": "https://unidadveterinaria.com.co/img/og-unidad-veterinaria.png",
-    "telephone": "+573219930949",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Cra. 19a #36A-27",
-      "addressLocality": "Villavicencio",
-      "addressRegion": "Meta",
-      "addressCountry": "CO"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": "4.1420",
-      "longitude": "-73.6266"
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "08:00",
-        "closes": "12:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "14:00",
-        "closes": "18:00"
-      }
-    ],
-    "sameAs": [
-      "https://www.instagram.com/davidaguilarucivet/"
-    ],
-    "founder": {
-      "@id": "https://unidadveterinaria.com.co/sobre-nosotros#david-aguilar"
-    },
-    "areaServed": {
-      "@type": "AdministrativeArea",
-      "name": "Villavicencio"
-    }
-  }
-  </script>
-
-  <!-- Person: Dr. David Aguilar -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": "https://unidadveterinaria.com.co/sobre-nosotros#david-aguilar",
-    "name": "Dr. David Aguilar León",
-    "alternateName": "Dr. David Aguilar",
-    "jobTitle": "Médico veterinario zootecnista y director de Unidad Veterinaria David Aguilar",
-    "description": "Médico veterinario zootecnista de la Universidad de los Llanos, magíster en Fisiología de la Universidad Nacional de Colombia y en formación en medicina interna de perros y gatos. 16 años de experiencia clínica con perros y gatos.",
-    "url": "https://unidadveterinaria.com.co/sobre-nosotros#dr-david-aguilar",
-    "worksFor": {
-      "@id": "https://unidadveterinaria.com.co/#veterinarycare"
-    },
-    "alumniOf": [
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "Universidad de los Llanos"
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "Universidad Nacional de Colombia"
-      }
-    ],
-    "hasCredential": [
-      {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "degree",
-        "name": "Médico veterinario zootecnista"
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "degree",
-        "name": "Magíster en Fisiología"
-      }
-    ],
-    "knowsAbout": [
-      "Medicina veterinaria",
-      "Fisiología veterinaria",
-      "Formación en medicina interna de perros y gatos",
-      "Cardiología veterinaria",
-      "Nefrología veterinaria",
-      "Gastroenterología veterinaria",
-      "Neurología veterinaria",
-      "Oncología veterinaria",
-      "Dermatología veterinaria"
-    ]
-  }
-  </script>
-
-  <!-- BreadcrumbList -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "@id": "https://unidadveterinaria.com.co/sobre-nosotros#breadcrumb",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Inicio",
-        "item": "https://unidadveterinaria.com.co/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Sobre nosotros",
-        "item": "https://unidadveterinaria.com.co/sobre-nosotros"
-      }
-    ]
-  }
-  </script>
-
+<!-- Person: Dr. David Aguilar -->
+<!-- BreadcrumbList -->
 <script src="js/tailwind-config.js"></script>
   <link rel="manifest" href="/manifest.json">
 
@@ -307,6 +154,195 @@
   <link rel="stylesheet" href="/css/scroll-animations.css">
   <script src="/js/scroll-animations.js" defer></script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://unidadveterinaria.com.co/#organizacion",
+      "name": "Unidad Veterinaria David Aguilar",
+      "url": "https://unidadveterinaria.com.co/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://unidadveterinaria.com.co/img/logo-unidad-veterinaria.png"
+      },
+      "telephone": "+573219930949",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cra. 19a #36A-27",
+        "addressLocality": "Villavicencio",
+        "addressRegion": "Meta",
+        "addressCountry": "CO"
+      },
+      "sameAs": [
+        "https://www.instagram.com/davidaguilarucivet/",
+        "https://share.google/kvPlioQcoaopc7cPg",
+        "https://www.google.com/maps?cid=810318319552231073"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://unidadveterinaria.com.co/#website",
+      "url": "https://unidadveterinaria.com.co/",
+      "name": "Unidad Veterinaria David Aguilar",
+      "inLanguage": "es-CO",
+      "publisher": {
+        "@id": "https://unidadveterinaria.com.co/#organizacion"
+      }
+    },
+    {
+      "@type": "VeterinaryCare",
+      "@id": "https://unidadveterinaria.com.co/#clinica",
+      "name": "Unidad Veterinaria David Aguilar",
+      "url": "https://unidadveterinaria.com.co/",
+      "logo": "https://unidadveterinaria.com.co/img/logo-unidad-veterinaria.png",
+      "image": "https://unidadveterinaria.com.co/img/og-unidad-veterinaria.png",
+      "telephone": "+573219930949",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cra. 19a #36A-27",
+        "addressLocality": "Villavicencio",
+        "addressRegion": "Meta",
+        "addressCountry": "CO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 4.150061,
+        "longitude": -73.622308
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "12:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "14:00",
+          "closes": "18:00"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Villavicencio"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Meta"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/davidaguilarucivet/",
+        "https://share.google/kvPlioQcoaopc7cPg",
+        "https://www.google.com/maps?cid=810318319552231073"
+      ],
+      "parentOrganization": {
+        "@id": "https://unidadveterinaria.com.co/#organizacion"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://unidadveterinaria.com.co/sobre-nosotros#david-aguilar",
+      "name": "David Aguilar León",
+      "jobTitle": "Médico Veterinario Zootecnista y Director",
+      "description": "Médico veterinario zootecnista de la Universidad de los Llanos (Unillanos) y magíster en Fisiología de la Universidad Nacional de Colombia. Fue docente de fisiología en la Universidad de los Llanos y en la Universidad Cooperativa de Colombia. Actualmente se encuentra en formación en medicina interna de perros y gatos.",
+      "worksFor": {
+        "@id": "https://unidadveterinaria.com.co/#clinica"
+      },
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad de los Llanos (Unillanos)"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Nacional de Colombia"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Médico Veterinario Zootecnista",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad de los Llanos (Unillanos)"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "Magíster en Fisiología",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad Nacional de Colombia"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Fisiología veterinaria",
+        "Medicina interna de perros y gatos"
+      ]
+    },
+    {
+      "@type": "AboutPage",
+      "@id": "https://unidadveterinaria.com.co/sobre-nosotros#webpage",
+      "url": "https://unidadveterinaria.com.co/sobre-nosotros",
+      "name": "Sobre Nosotros | Unidad Veterinaria David Aguilar",
+      "description": "Conoce al Dr. David Aguilar y a Unidad Veterinaria en Villavicencio: 16 años de experiencia clínica con perros y gatos y 5 años de la clínica.",
+      "inLanguage": "es-CO",
+      "isPartOf": {
+        "@id": "https://unidadveterinaria.com.co/#website"
+      },
+      "mainEntity": {
+        "@id": "https://unidadveterinaria.com.co/sobre-nosotros#david-aguilar"
+      },
+      "about": {
+        "@id": "https://unidadveterinaria.com.co/#clinica"
+      },
+      "publisher": {
+        "@id": "https://unidadveterinaria.com.co/#clinica"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://unidadveterinaria.com.co/sobre-nosotros#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://unidadveterinaria.com.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sobre nosotros",
+          "item": "https://unidadveterinaria.com.co/sobre-nosotros"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 
 <body class="bg-brand-deepNavy text-white font-sans antialiased selection:bg-brand-gold selection:text-white flex flex-col min-h-screen">
