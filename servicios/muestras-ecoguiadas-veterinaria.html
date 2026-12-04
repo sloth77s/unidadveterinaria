@@ -3,11 +3,38 @@
 <html lang="es" class="scroll-smooth">
 
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W8KRBC7X"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  // GTM diferido: carga a los 2,5 s del load o en la primera interaccion
+  (function () {
+    var gtmLoaded = false;
+    function loadGTM() {
+      if (gtmLoaded) return;
+      gtmLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-W8KRBC7X';
+      document.head.appendChild(s);
+    }
+    function onFirstInteraction() {
+      window.removeEventListener('pointerdown', onFirstInteraction);
+      window.removeEventListener('keydown', onFirstInteraction);
+      window.removeEventListener('scroll', onFirstInteraction);
+      window.removeEventListener('touchstart', onFirstInteraction);
+      loadGTM();
+    }
+    window.addEventListener('pointerdown', onFirstInteraction, { passive: true, once: true });
+    window.addEventListener('keydown', onFirstInteraction, { passive: true, once: true });
+    window.addEventListener('scroll', onFirstInteraction, { passive: true, once: true });
+    window.addEventListener('touchstart', onFirstInteraction, { passive: true, once: true });
+    if (document.readyState === 'complete') {
+      setTimeout(loadGTM, 2500);
+    } else {
+      window.addEventListener('load', function () { setTimeout(loadGTM, 2500); }, { once: true });
+    }
+  })();
 </script>
   <meta charset="UTF-8">
 
