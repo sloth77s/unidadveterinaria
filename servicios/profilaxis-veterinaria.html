@@ -268,22 +268,40 @@
       "@type": "Service",
       "@id": "https://unidadveterinaria.com.co/servicios/profilaxis-veterinaria#servicio",
       "name": "Profilaxis dental veterinaria en Villavicencio",
-      "description": "Limpieza dental con ultrasonido, pulido y evaluación de encías en perros y gatos. Valoración preanestésica y monitoreo.",
       "serviceType": "Profilaxis dental veterinaria en Villavicencio",
+      "description": "La profilaxis dental es la limpieza profesional de la boca: retira el sarro y la placa que el cepillado no alcanza, pule la superficie de los dientes y evalúa el estado de las encías.",
       "url": "https://unidadveterinaria.com.co/servicios/profilaxis-veterinaria",
-      "provider": {
-        "@id": "https://unidadveterinaria.com.co/#clinica"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Villavicencio"
-        },
-        {
+      "areaServed": {
+        "@type": "City",
+        "name": "Villavicencio",
+        "containedInPlace": {
           "@type": "AdministrativeArea",
           "name": "Meta"
         }
-      ]
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Dueños de perros y gatos"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "name": "Agendar por WhatsApp",
+        "serviceUrl": "https://wa.me/573219930949"
+      },
+      "provider": {
+        "@type": "VeterinaryCare",
+        "@id": "https://unidadveterinaria.com.co/#clinica",
+        "name": "Unidad Veterinaria David Aguilar",
+        "url": "https://unidadveterinaria.com.co/",
+        "telephone": "+573219930949",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cra. 19a #36A-27",
+          "addressLocality": "Villavicencio",
+          "addressRegion": "Meta",
+          "addressCountry": "CO"
+        }
+      }
     },
     {
       "@type": "MedicalWebPage",

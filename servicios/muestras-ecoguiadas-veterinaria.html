@@ -260,22 +260,40 @@
       "@type": "Service",
       "@id": "https://unidadveterinaria.com.co/servicios/muestras-ecoguiadas-veterinaria#servicio",
       "name": "Toma de muestras ecoguiadas en Villavicencio",
-      "description": "Punción con guía ecográfica para biopsias, masas y líquidos en Villavicencio. Procedimiento mínimamente invasivo con cita previa.",
       "serviceType": "Toma de muestras ecoguiadas en Villavicencio",
+      "description": "La toma de muestras ecoguiada consiste en usar la imagen de ultrasonido como guía para dirigir una aguja con precisión hacia un órgano, una masa o un líquido.",
       "url": "https://unidadveterinaria.com.co/servicios/muestras-ecoguiadas-veterinaria",
-      "provider": {
-        "@id": "https://unidadveterinaria.com.co/#clinica"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Villavicencio"
-        },
-        {
+      "areaServed": {
+        "@type": "City",
+        "name": "Villavicencio",
+        "containedInPlace": {
           "@type": "AdministrativeArea",
           "name": "Meta"
         }
-      ]
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Dueños de perros y gatos"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "name": "Agendar por WhatsApp",
+        "serviceUrl": "https://wa.me/573219930949"
+      },
+      "provider": {
+        "@type": "VeterinaryCare",
+        "@id": "https://unidadveterinaria.com.co/#clinica",
+        "name": "Unidad Veterinaria David Aguilar",
+        "url": "https://unidadveterinaria.com.co/",
+        "telephone": "+573219930949",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cra. 19a #36A-27",
+          "addressLocality": "Villavicencio",
+          "addressRegion": "Meta",
+          "addressCountry": "CO"
+        }
+      }
     },
     {
       "@type": "MedicalWebPage",

@@ -268,22 +268,40 @@
       "@type": "Service",
       "@id": "https://unidadveterinaria.com.co/servicios/lavado-broncoalveolar-veterinaria#servicio",
       "name": "Lavado broncoalveolar en Villavicencio",
-      "description": "Lavado broncoalveolar para estudiar tos crónica, asma felina y neumonía en Villavicencio. Procedimiento con sedación y cita previa.",
       "serviceType": "Lavado broncoalveolar en Villavicencio",
+      "description": "El lavado broncoalveolar (BAL) permite obtener células y secreciones del interior de las vías respiratorias bajas para estudiarlas en laboratorio.",
       "url": "https://unidadveterinaria.com.co/servicios/lavado-broncoalveolar-veterinaria",
-      "provider": {
-        "@id": "https://unidadveterinaria.com.co/#clinica"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Villavicencio"
-        },
-        {
+      "areaServed": {
+        "@type": "City",
+        "name": "Villavicencio",
+        "containedInPlace": {
           "@type": "AdministrativeArea",
           "name": "Meta"
         }
-      ]
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Dueños de perros y gatos"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "name": "Agendar por WhatsApp",
+        "serviceUrl": "https://wa.me/573219930949"
+      },
+      "provider": {
+        "@type": "VeterinaryCare",
+        "@id": "https://unidadveterinaria.com.co/#clinica",
+        "name": "Unidad Veterinaria David Aguilar",
+        "url": "https://unidadveterinaria.com.co/",
+        "telephone": "+573219930949",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cra. 19a #36A-27",
+          "addressLocality": "Villavicencio",
+          "addressRegion": "Meta",
+          "addressCountry": "CO"
+        }
+      }
     },
     {
       "@type": "MedicalWebPage",

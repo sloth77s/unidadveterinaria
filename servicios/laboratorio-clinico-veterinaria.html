@@ -260,22 +260,40 @@
       "@type": "Service",
       "@id": "https://unidadveterinaria.com.co/servicios/laboratorio-clinico-veterinaria#servicio",
       "name": "Laboratorio clínico veterinario en Villavicencio",
-      "description": "Hemograma, química sanguínea, urianálisis, coprológico y pruebas rápidas en Villavicencio. Resultados interpretados por el médico veterinario.",
       "serviceType": "Laboratorio clínico veterinario en Villavicencio",
+      "description": "El laboratorio clínico es la base para confirmar muchas enfermedades que en el examen físico solo se sospechan.",
       "url": "https://unidadveterinaria.com.co/servicios/laboratorio-clinico-veterinaria",
-      "provider": {
-        "@id": "https://unidadveterinaria.com.co/#clinica"
-      },
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Villavicencio"
-        },
-        {
+      "areaServed": {
+        "@type": "City",
+        "name": "Villavicencio",
+        "containedInPlace": {
           "@type": "AdministrativeArea",
           "name": "Meta"
         }
-      ]
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Dueños de perros y gatos"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "name": "Agendar por WhatsApp",
+        "serviceUrl": "https://wa.me/573219930949"
+      },
+      "provider": {
+        "@type": "VeterinaryCare",
+        "@id": "https://unidadveterinaria.com.co/#clinica",
+        "name": "Unidad Veterinaria David Aguilar",
+        "url": "https://unidadveterinaria.com.co/",
+        "telephone": "+573219930949",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cra. 19a #36A-27",
+          "addressLocality": "Villavicencio",
+          "addressRegion": "Meta",
+          "addressCountry": "CO"
+        }
+      }
     },
     {
       "@type": "MedicalWebPage",
